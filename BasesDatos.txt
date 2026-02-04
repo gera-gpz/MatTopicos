@@ -2,3 +2,5 @@ Oracle
 SqlServer
 MariaB
 MySQl
+MongoDB
+Redis
